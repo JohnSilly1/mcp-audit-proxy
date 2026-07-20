@@ -161,8 +161,10 @@ and the policy schema will probably shift before 1.0. If you're running
 vendor agents against real infrastructure and this log format doesn't cover
 what your compliance team actually needs, that's exactly the kind of
 feedback worth opening an issue for.
+```
 
-## License
+## Contact & Feedback
 
-No license is declared yet — add one before accepting external use or
-contributions.
+[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/johnsilly1)
+
+Got questions, ideas, or enterprise security use-cases? Feel free to reach out via Telegram or open an Issue!
