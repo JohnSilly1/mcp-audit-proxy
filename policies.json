@@ -1,0 +1,16 @@
+{
+  "policies": [
+    {
+      "agent_role": "support",
+      "allowed_tools": ["read_db", "fetch_weather", "search"],
+      "denied_tools": ["delete_user", "execute_shell"],
+      "max_rate_per_minute": 60
+    },
+    {
+      "agent_role": "dev",
+      "allowed_tools": ["read_db", "fetch_weather", "search", "run_tests"],
+      "denied_tools": ["delete_user", "execute_shell"],
+      "max_rate_per_minute": 120
+    }
+  ]
+}

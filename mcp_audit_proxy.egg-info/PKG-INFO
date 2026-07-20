@@ -1,0 +1,12 @@
+Metadata-Version: 2.4
+Name: mcp-audit-proxy
+Version: 0.1.0
+Summary: Policy-enforcing MCP reverse proxy with tamper-evident audit logging
+Requires-Python: >=3.10
+Requires-Dist: fastapi<1,>=0.115
+Requires-Dist: httpx<1,>=0.27
+Requires-Dist: pydantic<3,>=1.10
+Requires-Dist: uvicorn[standard]<1,>=0.30
+Provides-Extra: test
+Requires-Dist: pytest<10,>=8; extra == "test"
+Requires-Dist: ruff<1,>=0.9; extra == "test"
